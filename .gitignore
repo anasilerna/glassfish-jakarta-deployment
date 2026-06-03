@@ -1,0 +1,8 @@
+*.log
+*.jar
+*.war
+domains/*/logs/
+domains/*/generated/
+domains/*/osgi-cache/
+.idea/
+.vscode/
